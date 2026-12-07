@@ -77,7 +77,9 @@ Or from a shell:
 claude plugin install oh-english-again --marketplace logotekton/oh-english-again
 ```
 
-In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/oh-english-again`, and add **oh-english-again**. A plugin installed from a terminal for your user also loads in the desktop app.
+**In the Claude desktop app**, the `/plugin` command doesn't run. Click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/oh-english-again`, and add **oh-english-again**. A plugin installed from a terminal for your user also loads in the desktop app.
+
+The mod has no commands or skills of its own, so it may not stand out in plugin lists. To check it is installed, run `claude plugin list` in a terminal, or open a new session and look for the fold under a reply in another language.
 
 **From a clone.** To run a copy you can edit:
 

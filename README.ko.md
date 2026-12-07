@@ -77,7 +77,9 @@ oh-english-again은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에
 claude plugin install oh-english-again --marketplace logotekton/oh-english-again
 ```
 
-Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/oh-english-again`을 넣고 **oh-english-again**을 추가하면 돼요. 터미널에서 내 계정용으로 설치하면 데스크톱 앱에서도 같이 불러와요.
+**Claude 데스크톱 앱에서는** `/plugin` 명령이 동작하지 않아요. 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/oh-english-again`을 넣고 **oh-english-again**을 추가하면 돼요. 터미널에서 내 계정용으로 설치하면 데스크톱 앱에서도 같이 불러와요.
+
+이 모드는 자체 명령이나 스킬이 없어서 플러그인 목록에서 눈에 잘 안 띌 수 있어요. 설치됐는지는 터미널에서 `claude plugin list`로 보거나, 새 세션에서 다른 언어 답변 밑에 버튼이 붙는지로 확인하면 돼요.
 
 **레포를 받아서 쓰기.** 직접 고쳐 쓰고 싶을 때:
 
