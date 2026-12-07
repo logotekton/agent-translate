@@ -7,7 +7,7 @@
 **Read your coding agent in your own language, only when it drifts and only when you ask.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Dragoman%20mod-d97757)](#dragoman-for-claude-code)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Nativent%20mod-d97757)](#nativent-for-claude-code)
 
 [한국어](./README.ko.md)
 
@@ -22,11 +22,11 @@ You write to your coding agent in your own language, but in a long session it dr
 - **Ask the agent to answer again in your language.** That spends a whole turn of your main model and adds noise to the conversation it keeps reading.
 - **Paste the reply into a translator.** It doesn't know your project, so "the handler", "that lock" or "drop it to 0.2" come out vague or wrong.
 
-## Dragoman for Claude Code
+## Nativent for Claude Code
 
-> *dragoman* (n.): an interpreter who stood beside a diplomat, translating and also explaining what was being asked of them.
+> *Nativent* = **native** + ag**ent**: an agent that reads your coding agent's replies to you in your native language.
 
-Dragoman is a Claude Code mod that puts a small fold under any reply block that isn't in your language. Nothing runs until you open it. When you do, you get a briefing in your language:
+Nativent is a Claude Code mod that puts a small fold under any reply block that isn't in your language. Nothing runs until you open it. When you do, you get a briefing in your language:
 
 ```text
 ● I moved the retry logic into `api/client.ts` and the tests pass. Should I also
@@ -53,15 +53,15 @@ Dragoman is a Claude Code mod that puts a small fold under any reply block that 
     [ 1. 테스트 추가 ]  [ 2. 태그 먼저 ]
 ```
 
-### Why Dragoman
+### Why Nativent
 
 | | What it means for you |
 | :--- | :--- |
 | **Only what needs it** | The fold appears only under blocks that aren't in your language, and nothing is translated until you open it. Replies already in your language cost nothing. |
 | **A briefing, not just a translation** | A headline, a short summary, the decision the agent is asking you to make, and suggested replies that go straight into the prompt box, followed by the full translation. |
-| **Nothing to set up** | No API key, no translation server, no Python. Dragoman uses Claude Code's own model call (Haiku by default). |
+| **Nothing to set up** | No API key, no translation server, no Python. Nativent uses Claude Code's own model call (Haiku by default). |
 | **Your conversation stays untouched** | Translations are drawn on screen only. What the agent reads, and your prompts, stay exactly as they were. |
-| **Any language** | Dragoman learns your language from the prompts you type, never from notifications or tool output. Detection is tested on 20 languages, buttons are localized in 10, and any other language works by name. |
+| **Any language** | Nativent learns your language from the prompts you type, never from notifications or tool output. Detection is tested on 20 languages, buttons are localized in 10, and any other language works by name. |
 | **Code stays code** | Code blocks, inline code, file paths, commands and identifiers are kept as written. |
 | **Mac and Windows** | It runs inside Claude Code, so it works wherever Claude Code runs. No scripts, no installers. |
 
@@ -70,18 +70,18 @@ Dragoman is a Claude Code mod that puts a small fold under any reply block that 
 From a Claude Code terminal session:
 
 ```text
-/plugin install dragoman --marketplace logotekton/agent-translate
+/plugin install nativent --marketplace logotekton/agent-translate
 ```
 
 From a shell:
 
 ```bash
-claude plugin install dragoman --marketplace logotekton/agent-translate
+claude plugin install nativent --marketplace logotekton/agent-translate
 ```
 
-In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/agent-translate`, and add **dragoman**.
+In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/agent-translate`, and add **nativent**.
 
-Then write a prompt in your language. Dragoman learns your language from it, and the next reply in another language gets a fold.
+Then write a prompt in your language. Nativent learns your language from it, and the next reply in another language gets a fold.
 
 ### Settings
 
@@ -90,14 +90,14 @@ Then write a prompt in your language. Dragoman learns your language from it, and
 | `targetLanguage` | `auto` | The language you read in. `auto` follows the language you type. You can also name one: `Korean`, `日本語`, `es`, or any language name. |
 | `model` | `haiku` | The model that writes the briefing: `haiku` or `sonnet`. Sonnet is more careful, slower, and uses more of your Claude usage. |
 
-Change them with `/config` in a terminal session, or under `pluginConfigs.dragoman` in `~/.claude/settings.json`.
+Change them with `/config` in a terminal session, or under `pluginConfigs.nativent` in `~/.claude/settings.json`.
 
 ### Good to know
 
 - **Usage:** each fold you open makes one call to Claude Code's model, outside your main conversation. It counts toward your Claude usage, a little per open.
 - **One fold per block:** a reply split by tool calls can show a fold under each text block.
 - **Briefings are kept for the session.** After a restart, opening a fold calls the model again.
-- **Windows:** nothing in Dragoman is platform-specific, but so far it has only been run on macOS.
+- **Windows:** nothing in Nativent is platform-specific, but so far it has only been run on macOS.
 
 ## Roadmap
 

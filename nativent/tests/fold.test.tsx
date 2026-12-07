@@ -31,7 +31,7 @@ const engine = (on: any) => {
 
 const reply = (text: string, surface: 'terminal' | 'desktop') =>
   ({
-    plugin: 'dragoman',
+    plugin: 'nativent',
     surface,
     component: 'AssistantMessage',
     requestId: 'msg-1',

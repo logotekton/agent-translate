@@ -16,7 +16,7 @@ export type Entry = {
 
 declare module 'claude-code' {
   interface PluginState {
-    'dragoman': {
+    'nativent': {
       entries: Shaped<Record<string, Entry>>
       userLang: Shaped<string>
       lastPrompt: Shaped<string>
