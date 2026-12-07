@@ -1,0 +1,28 @@
+{
+  "name": "dragoman",
+  "version": "0.1.0",
+  "description": "Adds a fold under each reply that is not in your language: expand it for a summary, the decision asked of you, suggested replies and a full translation.",
+  "author": {
+    "name": "logotekton"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "targetLanguage": {
+      "type": "string",
+      "title": "Target language",
+      "description": "Language to read replies in, such as Korean, 日本語 or es. auto follows the language you write your prompts in.",
+      "default": "auto"
+    },
+    "model": {
+      "type": "string",
+      "title": "Interpreter model",
+      "description": "Model that writes the translation. It runs outside the main conversation and uses a little of your Claude usage per expand.",
+      "default": "haiku",
+      "options": [
+        "haiku",
+        "sonnet"
+      ]
+    }
+  }
+}

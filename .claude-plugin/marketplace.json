@@ -1,24 +1,24 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "agent-translate",
-  "description": "Live Agentic Interpreter & Sidekick for Claude Code, Antigravity, and Codex.",
+  "description": "Dragoman: read Claude Code's replies in your own language, only when they drift and only when you ask.",
   "owner": {
     "name": "logotekton"
   },
   "plugins": [
     {
-      "name": "agent-translate",
-      "description": "Zero-drag live side-pane interpreter that inspects your codebase and turns English agent replies into executive briefings, grounded translations, and interactive Sidekick Q&A.",
-      "version": "0.2.0",
+      "name": "dragoman",
+      "description": "Adds a fold under each reply that isn't in your language. Open it for a briefing in your language: summary, the decision asked of you, one-click suggested replies and a full translation. No API key, no server.",
+      "version": "0.1.0",
       "author": {
         "name": "logotekton"
       },
-      "source": "./",
+      "source": "./dragoman",
       "category": "development",
       "homepage": "https://github.com/logotekton/agent-translate",
       "repository": "https://github.com/logotekton/agent-translate",
       "license": "MIT",
-      "keywords": ["interpreter", "translation", "korean", "sidekick", "token-saver"]
+      "keywords": ["translation", "interpreter", "i18n", "briefing", "multilingual", "mod"]
     }
   ]
 }
