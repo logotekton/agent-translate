@@ -108,6 +108,12 @@ The mod has no commands or skills of its own, so it may not stand out in plugin 
 
 **Then** open a new session and write a prompt in your language. oh-english-again learns your language from it, and the next reply in another language gets a fold.
 
+**In a session that's already open:**
+
+1. **Load the plugin into it.** Adding the plugin from **+ → Plugins** in the desktop app takes effect right away. If you installed it from a terminal with `claude plugin install`, run `/reload-plugins` in the open session.
+2. **If no fold shows up, reopen the session.** Close and reopen it, or in a terminal run `claude --continue`. The conversation carries on, and the plugin loads as the session starts.
+3. **Write one prompt in your language.** The mod didn't see the prompts you typed before it loaded, so it learns your language from the next one. After that, replies in another language get a fold, and older replies can get one too as they're drawn again.
+
 ### Settings
 
 | Setting | Default | What it does |
