@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "agent-translate",
+  "name": "oh-english-again",
   "description": "Nativent: read Claude Code's replies in your own language, only when they drift and only when you ask.",
   "owner": {
     "name": "logotekton"
@@ -15,8 +15,8 @@
       },
       "source": "./nativent",
       "category": "development",
-      "homepage": "https://github.com/logotekton/agent-translate",
-      "repository": "https://github.com/logotekton/agent-translate",
+      "homepage": "https://github.com/logotekton/oh-english-again",
+      "repository": "https://github.com/logotekton/oh-english-again",
       "license": "MIT",
       "keywords": ["translation", "interpreter", "i18n", "briefing", "multilingual", "mod"]
     }
