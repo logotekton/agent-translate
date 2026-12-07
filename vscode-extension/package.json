@@ -1,0 +1,69 @@
+{
+  "name": "agent-translate",
+  "displayName": "Agent Translate — Coding Agent Context Translator",
+  "description": "Zero-agent-token right-click context-aware translator for Claude Code, Antigravity, and Codex.",
+  "version": "0.1.0",
+  "publisher": "agent-translate",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other", "Programming Languages"],
+  "activationEvents": [
+    "onCommand:agentTranslate.translateSelection",
+    "onCommand:agentTranslate.translateTerminalSelection",
+    "onCommand:agentTranslate.translateLatestReply",
+    "onCommand:agentTranslate.configureApiKey"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "agentTranslate.translateSelection",
+        "title": "🌐 한국어로 맥락 번역 (Agent Translate)"
+      },
+      {
+        "command": "agentTranslate.translateTerminalSelection",
+        "title": "🌐 한국어로 맥락 번역 (Agent Translate)"
+      },
+      {
+        "command": "agentTranslate.translateLatestReply",
+        "title": "⚡ Agent Translate: 방금 에이전트 답변 자동 번역 (0 토큰)"
+      },
+      {
+        "command": "agentTranslate.configureApiKey",
+        "title": "⚙️ Agent Translate: Gemini API 키 설정"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "when": "editorHasSelection",
+          "command": "agentTranslate.translateSelection",
+          "group": "navigation@1"
+        }
+      ],
+      "terminal/context": [
+        {
+          "when": "terminalTextSelected",
+          "command": "agentTranslate.translateTerminalSelection",
+          "group": "navigation@1"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "agentTranslate.translateSelection",
+        "key": "alt+shift+t",
+        "mac": "alt+shift+t",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "agentTranslate.translateTerminalSelection",
+        "key": "alt+shift+t",
+        "mac": "alt+shift+t",
+        "when": "terminalFocus && terminalTextSelected"
+      }
+    ]
+  }
+}

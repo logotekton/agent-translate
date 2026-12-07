@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-translate",
+  "description": "Live Agentic Interpreter & Sidekick for Claude Code, Antigravity, and Codex.",
+  "owner": {
+    "name": "logotekton"
+  },
+  "plugins": [
+    {
+      "name": "agent-translate",
+      "description": "Zero-drag live side-pane interpreter that inspects your codebase and turns English agent replies into executive briefings, grounded translations, and interactive Sidekick Q&A.",
+      "version": "0.2.0",
+      "author": {
+        "name": "logotekton"
+      },
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/logotekton/agent-translate",
+      "repository": "https://github.com/logotekton/agent-translate",
+      "license": "MIT",
+      "keywords": ["interpreter", "translation", "korean", "sidekick", "token-saver"]
+    }
+  ]
+}

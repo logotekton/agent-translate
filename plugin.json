@@ -1,0 +1,18 @@
+{
+  "name": "agent-translate",
+  "displayName": "Agent Translate — Live Agentic Interpreter",
+  "version": "0.2.0",
+  "description": "Live side-pane Agentic Interpreter & Sidekick for Claude Code, Antigravity, and Codex. Auto-detects English replies, inspects workspace files, and delivers TL;DR, Decision Points, Full Translation, and Sidekick Q&A at 0 main-agent token cost.",
+  "author": {
+    "name": "logotekton",
+    "url": "https://github.com/logotekton"
+  },
+  "homepage": "https://github.com/logotekton/agent-translate",
+  "repository": "https://github.com/logotekton/agent-translate",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "실시간 에이전트 통역 사이드패널 열어줘",
+    "방금 영어 답변 코드 맥락 반영해서 통역해줘",
+    "Agent Translate 자동 감시 상태 확인해줘"
+  ]
+}

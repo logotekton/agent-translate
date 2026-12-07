@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+mcp-app/node_modules/
+macos-app/build/
+.DS_Store
+*.vsix
