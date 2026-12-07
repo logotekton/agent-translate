@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/logo.svg" width="84" height="84" alt="Agent Translate 로고" />
+<img src="./assets/logo.svg" width="84" height="84" alt="oh-english-again 로고" />
 
-# Agent Translate
+# oh, English again.
 
-**코딩 에이전트가 영어로 튀었을 때, 필요한 답변만 내 언어로 읽기**
+**코딩 에이전트가 또 영어로 답했나요? Nativent는 그걸 막지 않아요. 대신 그 답변 밑에 모국어 브리핑을 접어서 붙여줘요.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Nativent%20mod-d97757)](#claude-code용-nativent)
@@ -70,16 +70,16 @@ Nativent는 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 
 Claude Code 터미널 세션에서:
 
 ```text
-/plugin install nativent --marketplace logotekton/agent-translate
+/plugin install nativent --marketplace logotekton/oh-english-again
 ```
 
 셸에서:
 
 ```bash
-claude plugin install nativent --marketplace logotekton/agent-translate
+claude plugin install nativent --marketplace logotekton/oh-english-again
 ```
 
-Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/agent-translate`를 넣고 **nativent**을 추가하면 돼요.
+Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/oh-english-again`를 넣고 **nativent**를 추가하면 돼요.
 
 설치한 뒤 내 언어로 프롬프트를 하나 쳐 주세요. Nativent가 그걸 보고 내 언어를 알아내고, 그다음부터 다른 언어로 온 답변에 버튼이 붙어요.
 

@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/logo.svg" width="84" height="84" alt="Agent Translate logo" />
+<img src="./assets/logo.svg" width="84" height="84" alt="oh-english-again logo" />
 
-# Agent Translate
+# oh, English again.
 
-**Read your coding agent in your own language, only when it drifts and only when you ask.**
+**Your coding agent answered in English again? Nativent doesn't stop it. It folds a briefing in your own language under the reply.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Nativent%20mod-d97757)](#nativent-for-claude-code)
@@ -70,16 +70,16 @@ Nativent is a Claude Code mod that puts a small fold under any reply block that 
 From a Claude Code terminal session:
 
 ```text
-/plugin install nativent --marketplace logotekton/agent-translate
+/plugin install nativent --marketplace logotekton/oh-english-again
 ```
 
 From a shell:
 
 ```bash
-claude plugin install nativent --marketplace logotekton/agent-translate
+claude plugin install nativent --marketplace logotekton/oh-english-again
 ```
 
-In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/agent-translate`, and add **nativent**.
+In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/oh-english-again`, and add **nativent**.
 
 Then write a prompt in your language. Nativent learns your language from it, and the next reply in another language gets a fold.
 

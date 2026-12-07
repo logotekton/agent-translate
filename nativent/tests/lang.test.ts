@@ -36,7 +36,7 @@ test('a Korean reply full of code, paths and English terms is still Korean', asy
   const text = [
     '`core/session_context.py`의 `_parse_claude_transcript`에서 race condition이 생겨서 lock을 추가했어요.',
     '```python\nwith open(path) as f:\n    for line in f:\n        yield json.loads(line)\n```',
-    'https://github.com/logotekton/agent-translate 에 push 할까요?',
+    'https://github.com/logotekton/oh-english-again 에 push 할까요?',
   ].join('\n\n')
   expect(detect(text)).toBe('ko')
 })
