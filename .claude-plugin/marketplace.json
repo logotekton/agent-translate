@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "oh-english-again",
+  "description": "oh-english-again: your coding agent answered in English again? It folds a briefing in your own language under the reply.",
+  "owner": {
+    "name": "logotekton"
+  },
+  "plugins": [
+    {
+      "name": "oh-english-again",
+      "description": "Adds a fold under each reply that isn't in your language. Open it for a briefing in your language: summary, the decision asked of you, one-click suggested replies and a full translation. No API key, no server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "logotekton"
+      },
+      "source": "./oh-english-again",
+      "category": "development",
+      "homepage": "https://github.com/logotekton/oh-english-again",
+      "repository": "https://github.com/logotekton/oh-english-again",
+      "license": "MIT",
+      "keywords": ["translation", "interpreter", "i18n", "briefing", "multilingual", "mod"]
+    }
+  ]
+}
