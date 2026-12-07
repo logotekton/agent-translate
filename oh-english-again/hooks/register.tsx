@@ -8,12 +8,12 @@ import type { Target } from './lang'
 // Change a tag when that value's fields change: it declines what an earlier
 // version stored, which outlives a reload.
 const entries = atom(
-  { plugin: 'nativent', key: 'entries' } as const,
+  { plugin: 'oh-english-again', key: 'entries' } as const,
   {} as Record<string, Entry>,
   { shape: 'entries-1' },
 )
 // lang-2: lang-1 could hold a language learned from a system notification.
-const userLang = atom({ plugin: 'nativent', key: 'userLang' } as const, '', {
+const userLang = atom({ plugin: 'oh-english-again', key: 'userLang' } as const, '', {
   shape: 'lang-2',
 })
 const STORE_KEY = 'readerLang'
@@ -24,7 +24,7 @@ const PERSON_ORIGINS = new Set(['composer', 'bridge'])
 export function isPersonPrompt(e: { origin?: { kind: string }; isMeta?: true; command?: unknown }): boolean {
   return e.command === undefined && e.isMeta !== true && PERSON_ORIGINS.has(e.origin?.kind ?? '')
 }
-const lastPrompt = atom({ plugin: 'nativent', key: 'lastPrompt' } as const, '', {
+const lastPrompt = atom({ plugin: 'oh-english-again', key: 'lastPrompt' } as const, '', {
   shape: 'prompt-1',
 })
 

@@ -31,7 +31,7 @@ const engine = (on: any) => {
 
 const reply = (text: string, surface: 'terminal' | 'desktop') =>
   ({
-    plugin: 'nativent',
+    plugin: 'oh-english-again',
     surface,
     component: 'AssistantMessage',
     requestId: 'msg-1',
