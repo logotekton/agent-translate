@@ -65,21 +65,32 @@ oh-english-again is a Claude Code mod that puts a small fold under any reply blo
 
 ### Getting started
 
+**From the marketplace (recommended).** In a Claude Code terminal session:
+
+```text
+/plugin install oh-english-again --marketplace logotekton/oh-english-again
+```
+
+Or from a shell:
+
+```bash
+claude plugin install oh-english-again --marketplace logotekton/oh-english-again
+```
+
+In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/oh-english-again`, and add **oh-english-again**. A plugin installed from a terminal for your user also loads in the desktop app.
+
+**From a clone.** To run a copy you can edit:
+
 1. Clone this repository:
 
    ```bash
    git clone https://github.com/logotekton/oh-english-again.git
    ```
 
-2. Point Claude Code at the mod folder inside it, `oh-english-again/oh-english-again`. Pick one:
+2. Point Claude Code at the mod folder inside it, `oh-english-again/oh-english-again`:
 
-   - **For one terminal session:**
-
-     ```bash
-     claude --plugin-dir ~/oh-english-again/oh-english-again
-     ```
-
-   - **For every session, the Claude desktop app included:** add the folder to the `env` block of `~/.claude/settings.json`.
+   - For one terminal session: `claude --plugin-dir ~/oh-english-again/oh-english-again`
+   - For every session, the desktop app included: add the folder to the `env` block of `~/.claude/settings.json`.
 
      ```json
      {
@@ -91,9 +102,9 @@ oh-english-again is a Claude Code mod that puts a small fold under any reply blo
 
      On Windows, write the path as `C:\\Users\\you\\oh-english-again\\oh-english-again`. If the variable already lists other folders, separate them with `:` on macOS and Linux, or `;` on Windows.
 
-3. Open a new session and write a prompt in your language. oh-english-again learns your language from it, and the next reply in another language gets a fold.
+   Use one way or the other: a plugin installed from the marketplace and the same plugin loaded from a folder would load twice.
 
-To update, run `git pull` in the cloned folder and open a new session.
+**Then** open a new session and write a prompt in your language. oh-english-again learns your language from it, and the next reply in another language gets a fold.
 
 ### Settings
 

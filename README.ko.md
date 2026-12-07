@@ -65,21 +65,32 @@ oh-english-again은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에
 
 ### 시작하기
 
+**마켓플레이스로 설치 (추천).** Claude Code 터미널 세션에서:
+
+```text
+/plugin install oh-english-again --marketplace logotekton/oh-english-again
+```
+
+셸에서는:
+
+```bash
+claude plugin install oh-english-again --marketplace logotekton/oh-english-again
+```
+
+Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/oh-english-again`을 넣고 **oh-english-again**을 추가하면 돼요. 터미널에서 내 계정용으로 설치하면 데스크톱 앱에서도 같이 불러와요.
+
+**레포를 받아서 쓰기.** 직접 고쳐 쓰고 싶을 때:
+
 1. 이 레포를 받아요.
 
    ```bash
    git clone https://github.com/logotekton/oh-english-again.git
    ```
 
-2. 그 안의 모드 폴더 `oh-english-again/oh-english-again`을 Claude Code에 연결해요. 둘 중 하나를 고르면 돼요.
+2. 그 안의 모드 폴더 `oh-english-again/oh-english-again`을 Claude Code에 연결해요.
 
-   - **터미널 세션 하나에서만 쓸 때:**
-
-     ```bash
-     claude --plugin-dir ~/oh-english-again/oh-english-again
-     ```
-
-   - **모든 세션에서 쓸 때 (Claude 데스크톱 앱 포함):** `~/.claude/settings.json`의 `env`에 폴더 경로를 적어요.
+   - 터미널 세션 하나에서만: `claude --plugin-dir ~/oh-english-again/oh-english-again`
+   - 모든 세션에서 (데스크톱 앱 포함): `~/.claude/settings.json`의 `env`에 폴더 경로를 적어요.
 
      ```json
      {
@@ -91,9 +102,9 @@ oh-english-again은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에
 
      윈도우에서는 `C:\\Users\\you\\oh-english-again\\oh-english-again`처럼 적어요. 이미 다른 폴더가 적혀 있으면 맥과 리눅스는 `:`, 윈도우는 `;`로 구분해서 이어 붙여요.
 
-3. 새 세션을 열고 내 언어로 프롬프트를 하나 쳐요. oh-english-again이 그걸 보고 내 언어를 알아내고, 그다음부터 다른 언어로 온 답변에 버튼이 붙어요.
+   두 방법 중 하나만 쓰세요. 마켓플레이스로 설치한 것과 폴더로 연결한 것이 둘 다 있으면 같은 모드가 두 번 불러와져요.
 
-업데이트하려면 받은 폴더에서 `git pull`을 하고 새 세션을 열면 돼요.
+**그다음** 새 세션을 열고 내 언어로 프롬프트를 하나 쳐요. oh-english-again이 그걸 보고 내 언어를 알아내고, 그다음부터 다른 언어로 온 답변에 버튼이 붙어요.
 
 ### 설정
 
