@@ -8,7 +8,6 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Dragoman%20mod-d97757)](#claude-code용-dragoman)
-[![Also](https://img.shields.io/badge/Also-Codex%20%7C%20Antigravity-7c3aed)](#codex와-antigravity용-실시간-통역-패널)
 
 [English](./README.md)
 
@@ -30,25 +29,25 @@
 Dragoman은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 접힘 버튼을 붙여요. 펼치기 전에는 아무것도 실행하지 않아요. 펼치면 내 언어로 브리핑을 보여줘요.
 
 ```text
-● I refactored the session parser so it skips Korean replies. Should I also add a
-  pytest for the Codex transcript format before we tag v0.2.1?
+● I moved the retry logic into `api/client.ts` and the tests pass. Should I also
+  add a timeout test for the upload endpoint before we tag v1.4.0?
 
   ▸ 🌐 한국어로 보기
 ```
 
 ```text
   ▾ 🌐 접기
-    세션 파서 수정과 테스트 추가 여부
+    재시도 로직 이동과 테스트 추가 여부
 
     요약
-    - 세션 파서가 한국어 답변을 건너뛰도록 바꿈
-    - v0.2.1 태그 전에 Codex 기록 형식 테스트를 추가할지 묻는 중
+    - 재시도 로직을 `api/client.ts`로 옮겼고 테스트는 통과
+    - v1.4.0 태그 전에 업로드 시간 초과 테스트를 추가할지 묻는 중
 
-    내가 정할 것: Codex 기록 형식 pytest를 지금 추가할지
+    내가 정할 것: 업로드 시간 초과 테스트를 지금 추가할지
 
     전체 통역
-    세션 파서를 리팩터링해서 한국어 답변은 건너뛰도록 했어요.
-    `v0.2.1` 태그를 달기 전에 Codex 기록 형식 pytest도 추가할까요?
+    재시도 로직을 `api/client.ts`로 옮겼고 테스트도 통과해요.
+    `v1.4.0` 태그를 달기 전에 업로드 엔드포인트의 시간 초과 테스트도 추가할까요?
 
     추천 답장 (누르면 입력창에 들어가요)
     [ 1. 테스트 추가 ]  [ 2. 태그 먼저 ]
@@ -64,7 +63,7 @@ Dragoman은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 
 | **대화는 그대로** | 번역은 화면에만 그려요. 에이전트가 읽는 내용과 내 프롬프트는 바뀌지 않아요. |
 | **어떤 언어든** | 내가 직접 친 프롬프트에서 내 언어를 알아내요. 알림이나 도구 출력은 근거로 쓰지 않아요. 언어 감지는 20개 언어로 테스트했고, 버튼 문구는 10개 언어로 준비했어요. 그 밖의 언어도 이름만 적으면 그 언어로 통역해요. |
 | **코드는 코드대로** | 코드 블록, 인라인 코드, 파일 경로, 명령어, 식별자는 원문 그대로 둬요. |
-| **맥과 윈도우** | 셸 스크립트나 OS별 코드가 없는 순수 모드예요. |
+| **맥과 윈도우** | Claude Code 안에서 돌아가서 Claude Code가 되는 곳이면 어디서든 돼요. 스크립트도 설치 프로그램도 없어요. |
 
 ### 설치
 
@@ -100,36 +99,10 @@ Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marke
 - **브리핑 보관**: 브리핑은 세션 동안만 기억해요. 재시작한 뒤에 다시 펼치면 모델을 다시 불러요.
 - **윈도우**: OS별 코드는 없지만, 지금까지는 macOS에서만 실행해 봤어요.
 
-## Codex와 Antigravity용 실시간 통역 패널
-
-이 레포에는 원래의 agent-translate 엔진도 들어 있어요. Claude Code, Codex, Antigravity의 세션 기록을 지켜보다가 영어 답변이 오면, 답변에 나온 파일을 직접 열어본 뒤 옆 패널에 브리핑해요. 지금은 한국어 브리핑만 만들고, macOS에서 Python 3가 필요해요.
-
-```bash
-git clone https://github.com/logotekton/agent-translate.git
-cd agent-translate
-./install.sh
-```
-
-- **Antigravity**: 오른쪽 보조 패널에서 **+ → 🌐 실시간 통역**을 눌러요.
-- **터미널의 Claude Code와 Codex**: `claude-ko`나 `codex-ko`로 실행하면 에이전트 옆에 통역 패널이 함께 열려요. 이미 열어둔 분할 창에서는 `agent-translate panel`을 실행하면 돼요. 패널에서는 `/easy`, `/risk`, `/reply`로 이어서 묻고, `/1`, `/2`로 추천 답장을 복사해요.
-
-이미 로그인해 둔 에이전트 CLI(`codex`, `agy`, `claude`)를 불러 쓰기 때문에, 이쪽도 API 키가 필요 없어요.
-
 ## 앞으로 할 일
 
-- Codex와 Antigravity에도 Dragoman 방식의 접힘 버튼 붙이기
 - Claude가 선택지를 내밀며 묻는 질문 창 번역하기
 - 재시작해도 브리핑 기억하기
-
-## 레포 구성
-
-| 경로 | 내용 |
-| :--- | :--- |
-| `dragoman/` | Claude Code용 Dragoman 모드: 훅, 언어 감지, 테스트 |
-| `core/` | 실시간 통역 엔진: 세션 기록 읽기, 작업 폴더 탐색, 브리핑 엔진, 감시 데몬, MCP 서버, 터미널 패널 |
-| `mcp-app/` | Antigravity 보조 패널 화면 |
-| `vscode-extension/` | 에디터·터미널 우클릭 메뉴 확장 |
-| `install.sh` | 실시간 통역 패널과 실행 명령 설치 |
 
 ## 라이선스
 
