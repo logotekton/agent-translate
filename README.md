@@ -63,6 +63,38 @@ oh-english-again is a Claude Code mod that puts a small fold under any reply blo
 | **Code stays code** | Code blocks, inline code, file paths, commands and identifiers are kept as written. |
 | **Mac and Windows** | It runs inside Claude Code, so it works wherever Claude Code runs. No scripts, no installers. |
 
+### Getting started
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/logotekton/oh-english-again.git
+   ```
+
+2. Point Claude Code at the mod folder inside it, `oh-english-again/oh-english-again`. Pick one:
+
+   - **For one terminal session:**
+
+     ```bash
+     claude --plugin-dir ~/oh-english-again/oh-english-again
+     ```
+
+   - **For every session, the Claude desktop app included:** add the folder to the `env` block of `~/.claude/settings.json`.
+
+     ```json
+     {
+       "env": {
+         "CLAUDE_CODE_PLUGIN_DIRS": "/Users/you/oh-english-again/oh-english-again"
+       }
+     }
+     ```
+
+     On Windows, write the path as `C:\\Users\\you\\oh-english-again\\oh-english-again`. If the variable already lists other folders, separate them with `:` on macOS and Linux, or `;` on Windows.
+
+3. Open a new session and write a prompt in your language. oh-english-again learns your language from it, and the next reply in another language gets a fold.
+
+To update, run `git pull` in the cloned folder and open a new session.
+
 ### Settings
 
 | Setting | Default | What it does |
