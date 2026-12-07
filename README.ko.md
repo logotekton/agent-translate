@@ -4,10 +4,10 @@
 
 # oh, English again.
 
-**코딩 에이전트가 또 영어로 답했나요? Nativent는 그걸 막지 않아요. 대신 그 답변 밑에 모국어 브리핑을 접어서 붙여줘요.**
+**코딩 에이전트가 또 영어로 답했나요? oh-english-again은 그걸 막지 않아요. 대신 그 답변 밑에 모국어 브리핑을 접어서 붙여줘요.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Nativent%20mod-d97757)](#claude-code용-nativent)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-mod-d97757)](#무엇을-하나요)
 
 [English](./README.md)
 
@@ -22,11 +22,9 @@
 - **"한국어로 다시 답해줘"라고 하기**: 메인 모델이 한 턴을 통째로 다시 써요. 다시 받은 답도 대화 기록에 쌓여서 에이전트가 계속 읽게 돼요.
 - **번역기에 붙여넣기**: 번역기는 내 프로젝트를 몰라요. "the handler", "that lock", "drop it to 0.2" 같은 말이 엉뚱하게 번역돼요.
 
-## Claude Code용 Nativent
+## 무엇을 하나요
 
-> *Nativent(네이티벤트)* = **native**(모국어) + ag**ent**(에이전트): 코딩 에이전트의 답변을 모국어로 읽어주는 에이전트
-
-Nativent는 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 접힘 버튼을 붙여요. 펼치기 전에는 아무것도 실행하지 않아요. 펼치면 내 언어로 브리핑을 보여줘요.
+oh-english-again은 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 접힘 버튼을 붙여요. 펼치기 전에는 아무것도 실행하지 않아요. 펼치면 내 언어로 브리핑을 보여줘요.
 
 ```text
 ● I moved the retry logic into `api/client.ts` and the tests pass. Should I also
@@ -53,7 +51,7 @@ Nativent는 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 
     [ 1. 테스트 추가 ]  [ 2. 태그 먼저 ]
 ```
 
-### Nativent의 장점
+### oh-english-again의 장점
 
 | | 무슨 뜻이냐면 |
 | :--- | :--- |
@@ -72,7 +70,7 @@ Nativent는 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 
 | `targetLanguage` | `auto` | 읽을 언어예요. `auto`면 내가 치는 언어를 따라가요. `Korean`, `日本語`, `es`처럼 직접 정할 수도 있고, 목록에 없는 언어도 이름을 적으면 돼요. |
 | `model` | `haiku` | 브리핑을 만드는 모델이에요. `haiku`와 `sonnet` 중에서 골라요. `sonnet`이 더 꼼꼼하지만 느리고 Claude 사용량도 더 들어요. |
 
-터미널 세션에서는 `/config`로 바꾸고, 아니면 `~/.claude/settings.json`의 `pluginConfigs.nativent` 아래에 적으면 돼요.
+터미널 세션에서는 `/config`로 바꾸고, 아니면 `~/.claude/settings.json`의 `pluginConfigs.oh-english-again` 아래에 적으면 돼요.
 
 ### 알아두면 좋은 것
 
