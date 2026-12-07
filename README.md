@@ -65,24 +65,6 @@ Nativent is a Claude Code mod that puts a small fold under any reply block that 
 | **Code stays code** | Code blocks, inline code, file paths, commands and identifiers are kept as written. |
 | **Mac and Windows** | It runs inside Claude Code, so it works wherever Claude Code runs. No scripts, no installers. |
 
-### Install
-
-From a Claude Code terminal session:
-
-```text
-/plugin install nativent --marketplace logotekton/oh-english-again
-```
-
-From a shell:
-
-```bash
-claude plugin install nativent --marketplace logotekton/oh-english-again
-```
-
-In the Claude desktop app, click **+** next to the prompt box, then **Plugins → Add marketplace**, enter `logotekton/oh-english-again`, and add **nativent**.
-
-Then write a prompt in your language. Nativent learns your language from it, and the next reply in another language gets a fold.
-
 ### Settings
 
 | Setting | Default | What it does |

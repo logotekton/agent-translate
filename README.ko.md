@@ -65,24 +65,6 @@ Nativent는 Claude Code 모드예요. 내 언어가 아닌 답변 밑에 작은 
 | **코드는 코드대로** | 코드 블록, 인라인 코드, 파일 경로, 명령어, 식별자는 원문 그대로 둬요. |
 | **맥과 윈도우** | Claude Code 안에서 돌아가서 Claude Code가 되는 곳이면 어디서든 돼요. 스크립트도 설치 프로그램도 없어요. |
 
-### 설치
-
-Claude Code 터미널 세션에서:
-
-```text
-/plugin install nativent --marketplace logotekton/oh-english-again
-```
-
-셸에서:
-
-```bash
-claude plugin install nativent --marketplace logotekton/oh-english-again
-```
-
-Claude 데스크톱 앱에서는 입력창 옆 **+** → **Plugins → Add marketplace**에 `logotekton/oh-english-again`를 넣고 **nativent**를 추가하면 돼요.
-
-설치한 뒤 내 언어로 프롬프트를 하나 쳐 주세요. Nativent가 그걸 보고 내 언어를 알아내고, 그다음부터 다른 언어로 온 답변에 버튼이 붙어요.
-
 ### 설정
 
 | 설정 | 기본값 | 하는 일 |
