@@ -17,10 +17,14 @@
 
 ## The problem
 
-You write to your coding agent in your own language, but in a long session it drifts back to English, even with a language setting or a rule in `CLAUDE.md`. Then you have two bad options:
+You write to your coding agent in your own language, but in a long session it drifts back to English.
+
+I tried. I set the language option. I wrote "please, answer in Korean" in `CLAUDE.md`. I added a hook that begs again before every prompt. It still answered in English. So I stopped fighting it and decided to accept it: *oh, English again.*
+
+The usual workarounds don't help much either:
 
 - **Ask the agent to answer again in your language.** That spends a whole turn of your main model and adds noise to the conversation it keeps reading.
-- **Paste the reply into a translator.** It doesn't know your project, so "the handler", "that lock" or "drop it to 0.2" come out vague or wrong.
+- **Paste the reply into a translator.** It only sees the text you pasted, not what you asked. You get the sentences in your language, but you still have to work out what the agent wants from you.
 
 ## What it does
 
